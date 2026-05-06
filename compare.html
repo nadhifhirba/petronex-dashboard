@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Compare</title>
+<style>
+body { margin:0; background:#222; display:flex; gap:0; height:100vh; overflow:auto; }
+.panel { flex:1; display:flex; flex-direction:column; align-items:center; min-width:0; }
+.panel img, .panel iframe { width:100%; height:auto; }
+h3 { color:#fff; padding:8px; margin:0; background:#333; width:100%; text-align:center; font-family:sans-serif; }
+</style>
+</head>
+<body>
+<div class="panel">
+  <h3>Reference (27-dashboard-main.png)</h3>
+  <img src="file:///Users/malka/Downloads/Petronex-Images/27-dashboard-main.png" />
+</div>
+<div class="panel">
+  <h3>My Build (localhost:3002)</h3>
+  <iframe src="http://localhost:3002" style="width:100%; height:600px; border:none;"></iframe>
+</div>
+</body>
+</html>
